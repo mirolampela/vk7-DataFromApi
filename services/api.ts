@@ -1,7 +1,8 @@
 import { Character, Quote, Movie, QuoteWithDetails } from '../types/apiTypes';
 
 const API_BASE_URL = 'https://the-one-api.dev/v2';
-const API_KEY = 'hOxCOLRPROWf_O2nU-QD';
+//Insert here API key
+const API_KEY = '******';
 
 class apiService {
   private headers = {
